@@ -1,0 +1,42 @@
+@font-face {
+    font-family: Starjout;
+    src: url(../Fonts/Starjout.ttf);
+}
+
+@font-face {
+    font-family: TradeGothic;
+    src: url(../Fonts/TradeGothic.otf);
+}
+
+body{
+    background-color: black;
+}
+
+
+body{
+    font-family: TradeGothic;
+    font-size: 105%;
+}
+
+#mainTitle{
+    background-color: black;
+    padding: 15%;
+}
+
+.btn{
+    color: black;
+    padding: 10%;
+    margin: 2%;
+    font-family: Starjout;
+    font-size: 150%;
+    border: 0;
+}
+
+footer{
+    font-size: 100%;
+    background-color: gray;
+    margin-bottom: 0%;
+    margin-top: 20%;
+    text-align: center;
+    align-items: flex-end;
+}

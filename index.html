@@ -3,24 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Acervo Mos Eisley</title>
+  <title>Acervo Kamino</title>
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css" integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
   <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js" integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="./CSS/style.css">
 </head>
 <body>
+    <video autoplay muted loop id="videoBG">
+        <source src="./Videos/star-wars-battlefront-ii-battle-of-kamino-moewalls-com.mp4" type="video/mp4">
+    </video>
+
     <header>
         <nav class="navbar navbar-expand-sm navbar-light bg-dark">
             <div class="container-fluid" style="color: white;">
-                <a class="navbar-brand" href="./index.html" style="font-family: Starjout;">a.m.e.</a>
+                <a class="navbar-brand" href="./index.html" style="font-family: Starjout;">a.k.</a>
                 <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarID"
                     aria-controls="navbarID" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarID">
                     <div class="navbar-nav">
-                        <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+                        <a class="nav-link active" aria-current="page" href="./index.html"><b>Home</b></a>
                         <a class="nav-link active" aria-current="page" href="./HTML/Personagens.html">Personagens</a>
                         <a class="nav-link active" aria-current="page" href="./HTML/Planetas.html">Planetas</a>
                         <a class="nav-link active" aria-current="page" href="./HTML/Naves.html">Naves</a>
@@ -30,12 +34,11 @@
         </nav>
     </header>
 
-    <main class="container">
-        <section class="container text-center width"  id="mainTitle">
-            <h1 style="font-family: Starjout; font-size: 400%; text-shadow: -1px -1px 0 yellow, 1px -1px 0 yellow,
-          -1px 1px 0 yellow, 1px 1px 0 yellow; color: black;">acervo mos eisley</h1>
+    
 
-            <p style="color: white;">insira background animado foda</p>
+    <main class="container">
+        <section class="container text-center flex-column d-flex"  id="mainTitle">
+            <h1>acervo kamino</h1>
 
             <div class="container" id="selection">
                 <a id="pers" class="btn btn-primary btn-sm bg-dark" href="./HTML/Personagens.html" role="button">personagens</a>
@@ -43,10 +46,15 @@
                 <a id="naves" class="btn btn-primary btn-sm bg-dark" href="./HTML/Naves.html" role="button">naves</a>
             </div>
         </section>
-
-        <!--footer a ser adicionado-->
     </main>
 
+    <footer>
+            
+        <p><b>ACERVO KAMINO</b> todos os direitos reservados</p>
+        <p>© "STAR WARS" é uma marca registrada da LucasArts e The Walt Disney Company</p>
+        
+    </footer>
+    
     <script src="./JS/script.js"></script>
 </body>
 </html>

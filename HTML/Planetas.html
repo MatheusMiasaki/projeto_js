@@ -3,11 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Acervo Mos Eisley - Personagens</title>
+  <title>Planetas | Acervo Kamino</title>
+
+  <link rel="apple-touch-icon" sizes="180x180" href="../img/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../img/favicon/favicon-16x16.png">
+  <link rel="manifest" href="../img/favicon/site.webmanifest">
+
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css" integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
   <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js" integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="../CSS/style.css">
+
+  <style>
+    .btn{
+        font-family: TradeGothic;
+    }
+
+    @media screen and (orientation:portrait) {
+        section{
+            flex-direction: column;
+        }
+    }
+  </style>
 </head>
 <body>
     <header>
@@ -30,15 +48,13 @@
         </nav>
     </header>
 
-    <main>
-        <section class="container text-center">
-            <h1>planetas</h1>
+    <main id="list" class="container text-center">
+       
+        <h1>planetas</h1>
+        
+        <div class="container d-flex flex-wrap justify-content-center" id="planetsList">
             
-            <div class="container" id="planetsList">
-                
-            </div>
-
-        </section>
+        </div>
 
     </main>
 
@@ -49,6 +65,6 @@
         
     </footer>
 
-    <script src="../JS/script.js"></script>
+    <script src="../JS/planets.js"></script>
 </body>
 </html>

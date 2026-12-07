@@ -2,11 +2,15 @@ const charaList = document.querySelector('#charaList')
 
 window.onload = function (){
 
-    /*if(!localStorage.apiList){*/
-        const apiList = [];
-        localStorage.setItem('apiList', JSON.stringify(apiList));
-    /*}*/
-    getCast();
+    if(!localStorage.charaAPIList){
+        const charaAPIList = [];
+        localStorage.setItem('charaAPIList', JSON.stringify(charaAPIList));
+        getAPICast();
+    }
+    else{
+        getLocalCast(1);
+    }
+    
     
 };
 
@@ -16,11 +20,11 @@ function getLinkedAssetName(link){
     return assetJson.name;
 }
 
-async function getCast(){
+async function getAPICast(){
     const castURL = 'https://swapi.dev/api/people/';
     console.log(castURL);
 
-    for (let i = 1; i <= 4; i++){
+    for (let i = 1; i <= 8; i++){
         const resposta = await fetch(`${castURL}${i}`);
 
         if (!resposta.ok){
@@ -41,15 +45,34 @@ async function getCast(){
             charaList.appendChild(section);
             section.appendChild(p);
 
-            const apiList = JSON.parse(localStorage.getItem('apiList'));
-            apiList.push(jsonCast);
-            localStorage.setItem('apiList',JSON.stringify(apiList));
+            const charaAPIList = JSON.parse(localStorage.getItem('charaAPIList'));
+            charaAPIList.push(jsonCast);
+            localStorage.setItem('charaAPIList',JSON.stringify(charaAPIList));
 
-            console.log(apiList);
+            console.log(charaAPIList);
         }
     }
 
     console.log(charaList);
+}
+
+// i lê início de contagem
+function getLocalCast(i){
+
+    const charaAPIList = JSON.parse(localStorage.getItem('charaAPIList'));
+    for (let character of charaAPIList){
+        const section = document.createElement('button')
+        section.className += "btn btn-primary btn-sm bg-dark";
+        section.id += `element${i}`;
+        const p = document.createElement('p');
+
+        p.textContent = character.name;
+
+        charaList.appendChild(section);
+        section.appendChild(p);
+        i++;
+    }
+
 }
 
 

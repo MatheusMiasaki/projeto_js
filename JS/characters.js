@@ -1,10 +1,26 @@
 const charaList = document.querySelector('#charaList')
 
+window.onload = function (){
+
+    /*if(!localStorage.apiList){*/
+        const apiList = [];
+        localStorage.setItem('apiList', JSON.stringify(apiList));
+    /*}*/
+    getCast();
+    
+};
+
+function getLinkedAssetName(link){
+    const asset = fetch(link);
+    const assetJson = asset.json;
+    return assetJson.name;
+}
+
 async function getCast(){
     const castURL = 'https://swapi.dev/api/people/';
     console.log(castURL);
 
-    for (let i = 1; i <= 20; i++){
+    for (let i = 1; i <= 4; i++){
         const resposta = await fetch(`${castURL}${i}`);
 
         if (!resposta.ok){
@@ -15,7 +31,9 @@ async function getCast(){
 
             console.log(jsonCast);
             
-            const section = document.createElement('section')
+            const section = document.createElement('button')
+            section.className += "btn btn-primary btn-sm bg-dark";
+            section.id += `element${i}`;
             const p = document.createElement('p');
 
             p.textContent = jsonCast.name;
@@ -23,16 +41,17 @@ async function getCast(){
             charaList.appendChild(section);
             section.appendChild(p);
 
+            const apiList = JSON.parse(localStorage.getItem('apiList'));
+            apiList.push(jsonCast);
+            localStorage.setItem('apiList',JSON.stringify(apiList));
+
+            console.log(apiList);
         }
     }
+
+    console.log(charaList);
 }
 
-window.onload = function (){
 
-    if(!localStorage.apiList){
-        const apiList = [];
-        localStorage.setItem('Lista', JSON.stringify(apiList));
-    }
-    getCast();
-    
-};
+
+

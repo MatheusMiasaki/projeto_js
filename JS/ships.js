@@ -7,7 +7,7 @@ window.onload = function (){
         getAPIShips();
     }
     else{
-        getLocalShips(2);
+        getLocalShips(1);
     }
     
     
@@ -106,7 +106,7 @@ function criarModal(entity){
             <p>Custo em créditos: ${entity.cost_in_credits}</p>
             <p>Comprimento: ${entity.length}</p>
             <p>Velocidade de entrada na atmosfera: ${entity.max_atmosphering_speed}</p>
-            <p>Equipe: ${entity.crew}</p>
+            <p>Capacidade de pilotos: ${entity.crew}</p>
             <p>Capacidade de passageiros: ${entity.passengers}</p>
             <p>Capacidade de carga: ${entity.cargo_capacity}</p>
             <p>Duração de itens de consumo: ${entity.consumables}</p>

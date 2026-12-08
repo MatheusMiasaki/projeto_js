@@ -46,12 +46,16 @@ h1{
     margin: 0;
 }
 
-#charaList{
+.navbar-brand, .navbar-nav{
+    color: rgb(197, 197, 197);
+}
+
+span{
     color: white;
 }
 
 .btn{
-    color: black;
+    color: rgb(221, 221, 221);;
     padding: 5%;
     margin: 2%;
     font-family: Starjout;
@@ -71,6 +75,11 @@ footer{
 
 #list{
     padding-bottom: 10%;
+}
+
+.modal-content{
+    color: white;
+    background-color: rgb(54, 54, 54);
 }
 
 @media screen and (orientation: portrait){
